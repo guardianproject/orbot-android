@@ -1,4 +1,4 @@
-* soporte agregado para puentes Snowflake
-* soporte actualizado para puentes Obfs4 y Meek
-* aumento de la velocidad de la función " Solicitar nuevos puentes »
-* Tor actualizado a la versión 0.4.4.6
+* añadido soporte de puente de Snowflake
+* soporte actualizado de Obfs4 y puente Meek
+* velocidad mejorada de la función" Solicitar nuevos puentes"
+* Actualización de Tor a 0.4.4.6

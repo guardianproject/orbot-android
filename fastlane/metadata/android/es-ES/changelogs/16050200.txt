@@ -1,1 +1,1 @@
-Corregido el error relacionado con el inicio de un servicio en segundo plano
+Corrige el bloqueo relacionado con el inicio de un servicio en segundo plano

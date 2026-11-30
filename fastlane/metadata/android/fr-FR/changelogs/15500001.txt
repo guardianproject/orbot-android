@@ -1,9 +1,10 @@
-***AVERTISSEMENT : CETTE NOUVELLE VERSION SUPPRIME TOUTES LES FONCTIONS RACINE. ***
-Utiliser le « Mode RPV applis » d’Orbot ou le navigateur Orfox au lieu du relais transparent avec racine.
+***AVERTISSEMENT : TOUTES LES FONCTIONS ROOT SONT RETIRÉES DE CETTE VERSION D’ORBOT.***
+Utilisez le « mode VPN par appli » d’Orbot ou le navigateur Orfox à la place du mandataire transparent avec root.
 
-* Mise à jour vers Tor 0.3.1.8
-* Fin des fonctions Racine/Relais transparent devenues instables et non testées
-* Relais transparent par RPV amélioré et nouvelle IU « Applis » » de sélection
-des applis 
-* Règle le problème d’inclusion d’info de licence Obfs4proxy 
-* Emplacements des ponts Meek les + récents
+* Tor 0.3.1.8
+* Fonctions Root / Transproxy retirées, devenues
+peu fiables et non testées
+* Mandataire transparent VPN AMÉLIORÉ et nouvelle interface
+de sélection des applis
+* Informations de licence d’Obfs4proxy incluses
+* Emplacements des ponts Meek mis à jour

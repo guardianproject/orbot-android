@@ -1,8 +1,8 @@
-– Mise à jour importante de l’interface utilisateur
-– Nouveaux assistants pour la configuration et la configuration des ponts
-– Améliorations de fonctions RPV
-– Correctifs pour les plantages de configuration des services onion/cachés
+- Mise à jour majeure de l’interface utilisateur !
+- Nouveaux assistants de configuration et de réglage des ponts
+- Fonctions VPN améliorées
+- Correctifs des plantages de configuration des services onion/cachés
 
-Et beaucoup plus…
+et bien plus encore…
 
-Nous remercions : pgerber, syphyr, Khsed4, BjarniRunar, non publié, igortoliveira, goapunk, SpotComms, AkshatAgrawal05, dixidroid, arrase et autres pour les problèmes, archivages et PR
+MERCI À : pgerber, syphyr, Khsed4, BjarniRunar, Unpublished, igortoliveira, goapunk, SpotComms, AkshatAgrawal05, dixidroid, arrase et les autres pour les rapports, les commits et les PR

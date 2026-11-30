@@ -1,9 +1,10 @@
-***ADVERTENCIA: TODAS LAS CARACTERÍSTICAS ROOT HAN SIDO ELIMINADAS DE ESTA NUEVA VERSIÓN DE ORBOT.***
-Use "Modo VPN de aplicaciones" o el navegador Orfox en lugar de proxy transparente c/root.
+*** ADVERTENCIA: TODAS LAS FUNCIONES DE ROOT SE HAN ELIMINADO DE ESTA NUEVA VERSIÓN DE ORBOT.***
+Utilice el "Modo VPN de aplicaciones" de Orbot o el navegador Orfox en lugar del proxy transparente con root.
 
 * Actualización a Tor 0.3.1.8
-* Se eliminó soporte para funciones Root / Transproxy por poco fiable y no probado
-* Soporte MEJORADO para proxy transparente VPN y nueva aplicación "Aplicaciones"
-interfaz usuario de selección
-* Inclusión licencia de Obfs4proxy
-* Actualización a últimas ubicaciones de puentes Meek compatibles con Tor
+* Se eliminó el soporte para las funciones Root / Transproxy tal como se habían convertido
+poco confiable y no probado
+* Soporte MEJORADO para proxy transparente VPN y nueva aplicación "Apps" 
+interfaz de usuario de selección
+* Abordar el problema de inclusión de información de licencia Obfs4proxy
+* Actualización a las últimas ubicaciones de puente Meek compatibles con Tor

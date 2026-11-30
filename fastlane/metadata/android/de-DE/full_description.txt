@@ -8,10 +8,10 @@ Tor bekam 2012 den Pioneer-Award der Electronic Frontier Foundation (EFF).
 ★ DATENSCHUTZ FÜR APPS: Jede App kann mittels Orbot VPN über Tor geleitet werden.
 ★ DATENSCHUTZ FÜR ALLE: Orbot verhindert, dass irgendjemand deine Verbindung beobachtet, um herauszufinden, welche Apps du verwendest oder welche Websites du besuchst. Alles was jemand, der deinen Datenverkehr überwacht, sehen kann ist, dass du Tor verwendest.
 
-***Wir lieben Rückmeldungen***
+***Wir freuen uns über Rückmeldungen***
 ★ MEHR ERFAHREN: Erfahre mehr über Orbot und beteilige dich daran auf https://orbot.app
 ★ ÜBER UNS: Das Guardian Project ist eine Gruppe von Entwicklern, die sichere mobile Apps und quelloffenen Code für eine bessere Zukunft erstellen.
-★ QUELLOFFEN: Orbot ist freie Software. Wirf einen Blick auf den Quellcode oder werde Teil der Community, um ihn zu verbessern: https://gitweb.torproject.org/orbot.git
+★ QUELLOFFEN: Orbot ist freie Software. Wirf einen Blick auf den Quellcode oder werde Teil der Community, um ihn zu verbessern: https://github.com/guardianproject/orbot
 ★ KONTAKT: Haben wir eine Funktion vergessen? Hast du einen Fehler gefunden? Wir würden uns freuen, von dir zu hören! Sende eine E-Mail an support@guardianproject.info
 
 ***Haftungsausschluss***

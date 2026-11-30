@@ -1,9 +1,9 @@
-– APK 30 % plus petite, moins de 10 Mb
- – mise à jour vers tor 0.3.3.5 (services Onion v3 et plus)
- – nombreux correctifs exécutables d’installation de tor, des transports enfichables
- – Fin du serveur HTTP « Polipo », géré directement par Tor
- – meilleure sélection de langue dans l’appli
+- APK 30 % plus petit, moins de 10 Mo ! 
+ - tor 0.3.3.5 (services onion v3 et plus)
+ - nombreux correctifs pour tor et l’installation des transports enfichables
+ - plus de serveur HTTP « Polipo », Tor s’en charge désormais
+ - choix de la langue amélioré dans l’appli
 
-NOUVELLE AUTORISATION : Accès « Mémoire externe » pour les données persistantes de sauvegarde des services onion. 
+NOUVELLE PERMISSION : l’accès au « stockage externe » sert à sauvegarder les services onion. 
 
-Notes complètes de mise à jour sur : https ://github.com/n8fr8/orbot/releases/tag/16.0.2-RC-1
+Notes de version complètes : https://github.com/n8fr8/orbot/releases/tag/16.0.2-RC-1

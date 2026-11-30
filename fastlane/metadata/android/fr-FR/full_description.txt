@@ -1,18 +1,18 @@
-Orbot est une appli de mandataire libre et gratuite qui permet à d’autres applis d’accéder à Internet de manière plus sûre. Orbot utilise Tor pour chiffrer votre trafic sur Internet et le cache ensuite en le faisant passer par une série d’ordinateurs répartis dans le monde entier. Tor est à la fois un logiciel libre et un réseau ouvert qui vous aident à vous défendre contre une forme de surveillance du réseau, appelée analyse du trafic, qui menace la liberté personnelle et la vie privée, les activités et les relations d’affaires confidentielles, ainsi que la sécurité des états.
+Orbot est une appli VPN et mandataire gratuite qui permet aux autres applis d’utiliser Internet de façon plus sûre. Orbot utilise Tor pour chiffrer votre trafic Internet, puis le dissimule en le faisant rebondir sur une série d’ordinateurs dans le monde entier. Tor est un logiciel libre et un réseau ouvert qui vous aide à vous défendre contre une forme de surveillance du réseau, appelée analyse du trafic, qui menace les libertés individuelles et la vie privée, les activités et relations commerciales confidentielles et la sécurité des États.
 
-Orbot est la seule appli à créer une connexion à Internet réellement privée. Comme l’écrit le New York Times : « quand une communication arrive de Tor, on ne peut jamais savoir ni d’où ni de qui elle provient ».
+Orbot est la seule appli qui crée une connexion Internet vraiment privée. Comme l’écrit le New York Times, « quand une communication arrive de Tor, on ne peut jamais savoir d’où ni de qui elle vient ». 
 
-Tor a reçu le Pioneer Award 2012 de la Fondation Frontière Électronique (FFÉ).
+Tor a reçu le prix Pioneer 2012 de l’Electronic Frontier Foundation (EFF).
 
-★ N’ACCEPTEZ AUCUN SUBSTITUT : Orbot est sans contestation la façon la plus sûre d’utiliser Internet sur Android. Orbot fait rebondir plusieurs fois votre trafic chiffré par des ordinateurs répartis dans le monde entier, au lieu de vous connecter directement comme le font les RPV et les mandataires. Ce processus prend un plus de temps, mais la meilleure protection possible des données personnelles et de votre identité vaut l’attente.
-★ PROTECTION POUR LES APPLIS : n’importe quelle appli installée peut utiliser Tor grâce à la fonction RPV d’Orbot, ou si elle dispose d’une fonction de mandataire, en utilisant les paramètres trouvés ici : https://goo.gl/2OA1y Utilisez Orbot avec Twitter, ou essayez la recherche privée sur le Web avec : https://goo.gl/lgh1p
-★ VIE PRIVÉE ET PROTECTION DES DONNÉES PERSONNELLES POUR TOUS : Orbot empêche quelqu’un qui surveille votre connexion de connaître les applis que vous utilisez ou les sites Web que vous visitez. Tout ce que quelqu’un qui surveille votre trafic réseau peut voir est que vous utilisez Tor.
+★ N’ACCEPTEZ AUCUN SUBSTITUT : Orbot est la façon la plus sûre d’utiliser Internet sur Android. Point. Orbot fait rebondir votre trafic chiffré plusieurs fois sur des ordinateurs dans le monde entier, au lieu de vous connecter directement comme les autres VPN et mandataires. Ce processus prend un peu plus de temps, mais la meilleure protection de la vie privée et de l’identité qui existe vaut bien cette attente.
+★ VIE PRIVÉE POUR LES APPLIS : n’importe quelle appli peut être routée par Tor grâce à la fonction VPN d’Orbot
+★ VIE PRIVÉE POUR TOUS : Orbot empêche quiconque surveille votre connexion de savoir quelles applis vous utilisez ou quels sites web vous visitez. Tout ce que peut voir quelqu’un qui surveille votre trafic réseau, c’est que vous utilisez Tor.
 
-***Les rétroactions, on aime ça***
-★ À PROPOS DE NOUS : le Projet Guardian est un groupe de développeurs qui produit des applis mobiles sécurisées et à code source ouvert, pour un lendemain meilleur.
-★ CODE SOURCE OUVERT : Orbot est un logiciel libre. Jetez un œil à notre code source ou joignez-vous à la communauté pour l’améliorer : https://github.com/guardianproject/orbot ou https://gitweb.torproject.org/orbot.git
-★ CONTACTEZ-NOUS : votre fonction favorite est-elle absente ? Avez-vous avez trouvé un bogue gênant ? Nous aimerions que vous nous en fassiez part. Envoyez-nous un courriel à support@guardianproject.info
+***Vos retours nous sont précieux***
+★ EN SAVOIR PLUS : découvrez Orbot et participez sur https://orbot.app
+★ QUI SOMMES-NOUS : Guardian Project est un groupe de développeurs qui créent des applis mobiles sécurisées et du code source ouvert pour un meilleur avenir.
+★ CODE SOURCE OUVERT : Orbot est un logiciel libre. Examinez notre code source ou rejoignez la communauté pour l’améliorer : https://github.com/guardianproject/orbot
+★ ÉCRIVEZ-NOUS : il manque votre fonction préférée ? Vous avez trouvé un bogue agaçant ? Nous serions ravis de vous lire ! Envoyez-nous un courriel : support@guardianproject.info
 
-***Avis***
-Le Projet Guardian développe des applis conçues pour protéger votre sécurité et votre anonymat. Les protocoles que nous utilisons sont généralement considérés comme des protocoles de pointe en matière de technologie de sécurité. Malgré la mise à niveau constante de nos logiciels afin de combattre les menaces les plus récentes et d’éliminer les bogues, aucune technologie n’est entièrement infaillible. Pour une sécurité et un anonymat maximaux, les utilisateurs doivent mettre en œuvre les meilleures pratiques afin d’assurer leur sécurité.
-https://securityinabox.org présente un bon guide d’introduction sur ces sujets
+***Avertissement***
+Guardian Project crée des applis conçues pour protéger votre sécurité et votre anonymat. Les protocoles que nous utilisons sont largement considérés comme l’état de l’art en matière de technologie de sécurité. Bien que nous mettions constamment nos logiciels à niveau pour contrer les dernières menaces et éliminer les bogues, aucune technologie n’est infaillible à 100 %. Pour une sécurité et un anonymat maximaux, les utilisateurs doivent appliquer les bonnes pratiques pour se protéger.  Vous trouverez un bon guide d’introduction à ces sujets sur https://securityinabox.org

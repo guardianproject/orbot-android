@@ -1,1 +1,1 @@
-Bir arka plan servisi başlatmayla ilgili çökmeleri düzeltir
+Arka plan hizmetinin başlatılmasıyla ilgili çökme düzeltildi

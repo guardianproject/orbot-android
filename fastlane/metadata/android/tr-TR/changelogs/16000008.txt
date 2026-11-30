@@ -1,8 +1,8 @@
-- Kullanıcı arayüzüne ilişkin önemli güncelleme!
-- Kurulum ve köprü yapılandırması için yeni sihirbazlar
+- Kullanıcı arayüzü ile ilgili önemli güncelleme!
+- Kurulum ve köprü yapılandırması için yeni yardımcılar
 - Geliştirilmiş VPN özellikleri
-- Onion/Gizli servis yapılandırması çökmeleri için düzeltmeler
+- Onion/Gizli hizmet yapılandırma çökmeleri için düzeltmeler
 
 ve daha fazlası...
 
-TEŞEKKÜRLER: pgerber, syphyr, Khsed4, BjarniRunar, Yayınlanmamış, igortoliveira, goapunk, SpotComms, AkshatAgrawal05, dixidroid, arrase ve sorunlar, commitler ve PR'ler için diğerleri
+TEŞEKKÜRLER: pgerber, syphyr, Khsed4, BjarniRunar, Unpublished, igortoliveira, goapunk, SpotComms, AkshatAgrawal05, dixidroid, arrase ve diğerlerine sorunlar, gönderimler ve itme istekleri için

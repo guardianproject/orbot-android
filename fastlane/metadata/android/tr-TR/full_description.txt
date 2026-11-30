@@ -1,18 +1,25 @@
-Orbot başka uygulamaların İnterneti daha güvenli olarak kullanmasını sağlayan özgür bir vekil sunucu uygulamasıdır. Orbot, Tor kullanarak İnternet trafiğinizi şifreler ve dünya üzerindeki pek çok farklı bilgisayardan geçirerek gizler. Tor, kişisel özgürlüğünüze ve bilgilerinize, gizli ticari işlemlerinize ve ilişkilerinize, devlet güvenliğine karşı tehdit oluşturan ve trafik analizi olarak bilinen ağ izlemelerine karşı koruma sağlayan bir özgür yazılım ve açık ağdır.
+Orbot, diğer uygulamaların interneti daha güvenli kullanmasını sağlayan ücretsiz bir VPN ve vekil sunucu uygulamasıdır. Orbot, internet trafiğinizi şifrelemek için Tor kullanır ve ardından dünyanın dört bir yanındaki bilgisayarlar arasında aktararak gizler. Tor, kişisel özgürlük ve gizliliği, önemli iş etkinliklerini ve ilişkilerini ve trafik incelemesi olarak bilinen devlet güvenliğini tehdit eden bir ağ gözetimi türüne karşı korumanıza yardımcı olan özgür yazılım ve açık bir ağdır.
 
-Orbot, gerçekten özel bir internet bağlantısı oluşturan tek uygulamadır. New York Times'ın yazdığı gibi, “bir iletişim Tor üzerinden gerçekleştiğinde, nereden ve kimden geldiğini asla bilemezsiniz.”
+Orbot, gerçekten gizliliği koruyan bir internet bağlantısı oluşturan tek uygulamadır. New York Times tarafından yazıldığı gibi, "Tor üzerinden bir iletişim geldiğinde, nereden veya kimden geldiğini asla bilemezsiniz."
 
-Tor, 2012 Electronic Frontier Foundation (EFF) Pioneer Ödülü'nü kazandı.
+Tor, 2012 Electronic Frontier Foundation (EFF) Öncü Ödülü sahibi.
 
-★ ALTERNATİF KABUL ETMEYİN: Orbot, Android'de interneti kullanmanın en güvenli yoludur. Bitti. Orbot, VPN'ler ve vekil sunucular gibi sizi doğrudan bağlamak yerine, şifreli trafiğinizi dünyanın dört bir yanındaki bilgisayarlardan birkaç kez sektirir. Bu işlem biraz daha uzun sürer, ancak kullanılabilir en güçlü gizlilik ve kimlik koruması beklemeye değer.
-★ UYGULAMALAR İÇİN GİZLİLİK: Orbot VPN özelliği aracılığıyla herhangi bir uygulama Tor üzerinden yönlendirilebilir.
-★ HERKES İÇİN GİZLİLİK: Tor, gizli olarak bir rakibi araştırmanıza, okuldaki Facebook engellemesini geçmenize veya iş yerinde spor izlemek için bir güvenlik duvarını atlamanıza yardımcı olabilir.
+★ YERİNE BAŞKASINI KABUL ETMEYİN: Orbot, Android üzerinde internet kullanmanın en güvenli yoludur. Nokta. Orbot, şifrelenmiş trafiğinizi doğrudan bağlayan diğer VPN hizmetleri ve vekil sunucular gibi değil, dünyanın dört bir yanındaki bilgisayarlar arasında birkaç kez aktararak iletir. Bu işlem biraz daha uzun sürer ancak var olan en güçlü gizlilik ve kimlik koruması için beklemeye değer.
 
-*** Geri Bildirimi Seviyoruz ***
-★ DAHA FAZLA BİLGİ EDİNİN: https://orbot.app adresinde Orbot hakkında daha fazla bilgi edinin ve dahil olun.
-★ HAKKIMIZDA: Guardian Project, daha iyi bir yarın için güvenli mobil uygulamalar ve açık kaynaklı kodlar yazan bir geliştirici grubudur.
-★ AÇIK-KAYNAK: Orbot özgür bir yazılımdır. Kaynak kodumuza bir göz atın veya daha iyi hale getirmek için topluluğa katılın: https://github.com/guardianproject/orbot
-★ BİZE MESAJ GÖNDERİN: En sevdiğiniz özellik eksik mi? Can sıkıcı bir hata mı buldunuz? Duymak isteriz! Bize bir e-posta gönderin: support@guardianproject.info
+★ UYGULAMALAR İÇİN GİZLİLİK: Herhangi bir uygulamanın trafiği Orbot VPN ile Tor ağından yönlendirilebilir
 
-*** Sorumluluk reddi ***
-Guardian Project, güvenliğinizi ve anonimliğinizi korumak için tasarlanmış uygulamalar yapar. Kullandığımız protokoller, güvenlik teknolojisinde son teknoloji olarak kabul edilmektedir. En son tehditlerle mücadele etmek ve hataları ortadan kaldırmak için yazılımımızı sürekli olarak geliştirmemize rağmen, hiçbir teknoloji %100 kusursuz değildir. Azami güvenlik ve anonimlik için, kullanıcılar kendilerini güvende tutmak üzere en iyi pratikleri uygulamalıdır.  Bu konulara ilişkin iyi bir tanıtım kılavuzunu https://securityinabox.org adresinde bulabilirsiniz.
+★ HERKES İÇİN GİZLİLİK: Orbot, bağlantınızı izleyen birinin hangi uygulamaları kullandığınızı veya hangi siteleri ziyaret ettiğinizi bilmesini engeller. Ağ trafiğinizi izleyen herkesin görebileceği tek şey Tor kullandığınız olur.
+
+**_Geri Bildirimleri Seviyoruz_**
+
+★ AYRINTILI BİLGİ ALIN: Orbot ile ilgili ayrıntılı bilgi alın ve https://orbot.app adresinden katılın
+
+★ HAKKIMIZDA: Guardian Project, daha iyi bir yarın için güvenli ve açık kaynak kodlu mobil uygulamalar yapan bir geliştirici grubudur.
+
+★ AÇIK KAYNAKLI: Orbot özgür bir yazılımdır. Kaynak kodumuza göz atın veya geliştirmek için topluluğa katılın: https://github.com/guardianproject/orbot
+
+★ BİZE YAZIN: Sevdiğiniz bir özellik mi eksik? Sinir bozucu bir hata mı buldunuz? Sizden haber almak isteriz! Bize e-posta gönderin: support@guardianproject.info
+
+**_Sorumluluk Reddi_**
+
+Guardian Project, güvenliğinizi ve anonimliğinizi korumak için tasarlanmış uygulamalar yapar. Kullandığımız iletişim kuralları, yaygın şekilde güvenlik teknolojisinde gelinen son nokta olarak kabul ediliyor. Güncel tehditlere karşı koymak ve hataları ortadan kaldırmak için yazılımımızı sürekli yükseltmemize rağmen, hiçbir teknoloji %100 kusursuz değildir. Olabilecek en iyi güvenliği ve anonimliği sağlamak için kullanıcılar kendilerini güvende tutabilecekleri en iyi uygulamaları kullanmalıdır. Bu konulara iyi bir giriş rehberi için https://securityinabox.org adresine bakabilirsiniz.

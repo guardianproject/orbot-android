@@ -1,4 +1,4 @@
-* VPN modu için önemli düzeltmeler
-* Yeni öntanımlı köprüler
-* Tor sürümü 0.4.0.4 olarak güncellendi
-* 64-bit modu ve Android Q için destek
+* VPN kipinde önemli düzeltmeler yapıldı
+* Yeni öntanımlı köprüler eklendi
+* Tor 0.4.0.4 sürümüne güncellendi
+* 64 bit kipi ve Android Q desteği eklendi

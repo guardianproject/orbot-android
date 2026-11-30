@@ -1,23 +1,18 @@
-Orbot är en gratis proxy-app som ger andra appar möjlighet att använda internet säkrare. Orbot använder Tor för att kryptera din Internet-trafik och döljer den sedan genom att studsa igenom en serie datorer runt om i världen. Tor är fri programvara och ett öppet nätverk som hjälper dig att försvara dig mot en form av nätverksövervakning som hotar personlig frihet och integritet, konfidentiell affärsverksamhet och relationer och statssäkerhet känd som trafikanalys.
+Orbot är en kostnadsfri VPN- och proxyapp som gör det möjligt för andra appar att använda internet säkrare. Orbot använder Tor för att kryptera internettrafiken och döljer den genom att skicka den via en serie datorer runt om i världen. Tor är fri programvara och ett öppet nätverk som hjälper dig att försvara dig mot en form av nätverksövervakning som hotar personlig frihet och integritet, konfidentiell affärsverksamhet och relationer samt statlig säkerhet, kallad trafikanalys.
 
-*** SAMSUNG GALAXY-ANVÄNDARE ***
-På vissa enheter lyssnar en Samsung-app på samma nätverksport som Orbot behöver. Ladda ner 'SockStat' från Google Play. Leta efter appen på port 9050. Tvinga stopp och inaktivera den appen. Du kan också försöka ändra Orbots inställning "Tor SOCKS" under felsökningssektionen till 9051 eller AUTO. Du kan se fixet i den här videon: https://www.youtube.com/watch?v=yK-nK4F67_g
-*****
+Orbot är den enda appen som skapar en verkligt privat internetanslutning. Som New York Times skriver: ”när en kommunikation kommer från Tor kan du aldrig veta varifrån eller från vem den kommer.”
 
-Orbot är den enda appen som skapar en verkligt privat internetanslutning. Som New York Times skriver, "när en kommunikation kommer från Tor, kan du aldrig veta var eller vem den kommer ifrån." Tor vann 2012 Electronic Frontier Foundation (EFF) Pioneer Award.
+Tor fick Electronic Frontier Foundations (EFF) Pioneer Award 2012.
 
-★ acceptera inga underlag: Orbot är det säkraste sättet att använda Internet på Android. Period. Orbot studsar din krypterade trafik flera gånger genom datorer runt om i världen, istället för att ansluta dig direkt som VPN: er och proxyer. Denna process tar lite längre tid, men det starkaste integritets- och identitetsskyddet som finns tillgängligt är värt att vänta.
-★ PRIVATE WEB SURFING: Använd med Orfox, det mest anonyma sättet att komma åt någon webbplats, även om den normalt är blockerad, övervakad eller på den dolda webben. Få Orfox: https://play.google.com/store/apps/details?id=info.guardianproject.orfox
-★ PRIVAT CHATMEDDELANDE: Använd ChatSecure med Orbot för att chatta konfidentiellt med vem som helst, var som helst gratis. Skaffa ChatSecure: https://goo.gl/O3FfS
-★ PRIVACY FÖR APPS: Varje installerad app kan använda Tor om den har en proxyfunktion med hjälp av inställningarna som hittas här: https://goo.gl/2OA1y Använd Orbot med Twitter eller prova privat webbsökning med DuckDuckGo: https: // goo.gl/lgh1p
-★ PRIVACY FÖR ALLA: Tor kan hjälpa dig att förtroligt förska en konkurrent, komma runt Facebook-blocket i skolan eller kringgå en brandvägg för att titta på sport på jobbet.
-★ PRIVACY GEM LÄTT: Kolla in vårt roliga, interaktiva genomgång: https://guardianproject.info/howto/browsefreely
-★ IT'S OFFICIAL: Detta är den officiella versionen av Tor onion routing service för Android.
+★ ACCEPTERA INGA ERSÄTTARE: Orbot är det säkraste sättet att använda internet på Android. Punkt. Orbot skickar den krypterade trafiken flera gånger via datorer runt om i världen i stället för att ansluta direkt, som andra VPN-tjänster och proxyservrar gör. Processen tar lite längre tid, men det starkaste tillgängliga skyddet för integritet och identitet är värt väntan.
+★ INTEGRITET FÖR APPAR: Alla appar kan dirigeras över Tor via Orbots VPN-funktion.
+★ INTEGRITET FÖR ALLA: Orbot hindrar den som övervakar anslutningen från att veta vilka appar du använder eller webbplatser du besöker. Den som övervakar nätverkstrafiken kan bara se att du använder Tor.
 
-*** Vi älskar feedback ***
-★ OM OSS: Guardian Project är en grupp utvecklare som gör säkra mobilappar och öppen källkod för en bättre morgondag.
-★ OPEN-SOURCE: Orbot är gratis programvara. Titta på vår källkod eller gå med i gemenskapen för att göra det bättre: https://gitweb.torproject.org/orbot.git
-★ MEDDELANDE OSS: Saknar vi din favoritfunktion? Hittade du ett irriterande fel? Vi skulle älska att höra från dig! Skicka ett e-postmeddelande till oss: support@guardianproject.info
+***Vi uppskattar återkoppling***
+★ LÄS MER: Läs mer om Orbot och engagera dig på https://orbot.app
+★ OM OSS: Guardian Project är en grupp utvecklare som skapar säkra mobilappar och programkod med öppen källkod för en bättre framtid.
+★ ÖPPEN KÄLLKOD: Orbot är fri programvara. Titta på källkoden eller gå med i gemenskapen och gör den bättre: https://github.com/guardianproject/orbot
+★ KONTAKTA OSS: Saknas din favoritfunktion? Har du hittat ett irriterande fel? Vi vill gärna höra från dig! Skicka e-post till support@guardianproject.info
 
-***Varning***
-The Guardian Project skapar appar som är utformade för att skydda din säkerhet och anonymitet. De protokoll som vi använder betraktas allmänt som de senaste inom säkerhetstekniken. Medan vi ständigt uppgraderar vår programvara för att bekämpa de senaste hoten och eliminera buggar, är ingen teknik 100% idiotsäker. För maximal säkerhet och anonymitet måste användare använda bästa praxis för att hålla sig själva säkra. Du hittar en bra introduktionsguide till dessa ämnen på https://securityinabox.org
+***Ansvarsfriskrivning***
+Guardian Project utvecklar appar som är utformade för att skydda din säkerhet och anonymitet. Protokollen vi använder anses allmänt höra till den främsta säkerhetstekniken. Vi uppdaterar ständigt programvaran för att hantera de senaste hoten och åtgärda fel, men ingen teknik är hundraprocentigt säker. För bästa möjliga säkerhet och anonymitet måste användare följa god praxis för att skydda sig själva. En bra introduktionsguide finns på https://securityinabox.org

@@ -1,2 +1,2 @@
-* correcciones para el soporte de Bridge
+* correcciones para el soporte del puente
 * actualizado a tor 0.4.1.5

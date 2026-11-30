@@ -1,4 +1,4 @@
 * Correcciones importantes para el modo VPN
-* Nuevos puentes por defecto
+* Nuevos puentes predeterminados
 * Actualizado a tor 0.4.0.4
-* Soporte para el modo de 64 bits y Android Q
+* Compatibilidad con el modo de 64 bits y Android Q

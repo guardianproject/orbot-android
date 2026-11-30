@@ -1,3 +1,3 @@
-- artık desteklenmediği için Meek "Bulut" köprü seçeneği kaldırıldı
-- Onion V3 hizmet desteği için daha fazla iyileştirmeler
-- #441 için, uygulama tabanlı VPN seçimi için uygulama aramasını düzeltir
+- Artık desteklenmediği için Meek "Cloud" köprü seçeneği kaldırıldı
+- Onion V3 hizmeti desteğinde daha fazla iyileştirme yapıldı
+- #441 için, uygulama temelli VPN seçiminde uygulama araması düzeltildi
