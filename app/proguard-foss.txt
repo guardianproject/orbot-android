@@ -1,0 +1,2 @@
+# FOSS builds are shrunk but keep readable names, for auditing and stack traces
+-dontobfuscate

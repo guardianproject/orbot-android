@@ -85,7 +85,7 @@ configure<ApplicationExtension> {
     buildTypes {
         getByName("release") {
             isShrinkResources = false
-            isMinifyEnabled = false
+            isMinifyEnabled = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.txt"
             )
@@ -118,8 +118,10 @@ configure<ApplicationExtension> {
             dimension = "store"
         }
         // F-Droid and other non-Play builds: no proprietary dependencies, Tip Jar is hidden
+        // shrunk and optimized like Play builds, but not obfuscated
         create("foss") {
             dimension = "store"
+            proguardFile("proguard-foss.txt")
         }
     }
 
