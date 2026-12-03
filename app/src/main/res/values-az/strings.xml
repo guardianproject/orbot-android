@@ -125,7 +125,7 @@
     <string name="backup_restored">Ehtiyat nüsxə bərpa edildi</string>
     <string name="v3_onion">.onion Domeni</string>
     <string name="v3_key_hash">Base32-də x25519 Şəxsi Açar</string>
-    <string name="btn_choose_apps">Tətbiqləri seçin</string>
+    <string name="btn_choose_apps">Tətbiqləri Seç</string>
     <string name="snowflake_proxy_msg_title">Bağlantı Bildirişini Göstər</string>
     <string name="secure_your_connection_subtitle">Tətbiqləri şəbəkə monitorinqindən gizlədin və bloklandıqda giriş əldə edin.</string>
     <string name="btn_configure">Necə Qoşulmalı Seçin</string>
@@ -330,4 +330,20 @@
     <string name="stop_test">Testi Dayandır</string>
     <string name="approved">Təsdiqləndi</string>
     <string name="not_approved">Təsdiqlənmədi</string>
+    <string name="donate_button_label">🧅 İanə edin 💸</string>
+    <string name="donate_title">Orbot və Tor: Sizin tərəfinizdən dəstəklənir</string>
+    <string name="donate_message">Böyük Texnologiya şirkətlərindən fərqli olaraq Tor pul qazanmaq üçün məlumatlarınızı satmır. Əvəzində hər il ianəçilər Tor-u güclü saxlayır. Bu gün ianə etməklə hərəkata qoşulun!</string>
+    <string name="donate_to_tor">Tor-a İanə Edin 🧅</string>
+    <string name="tip_jar_title">Orbot İanə Qutusu 💸</string>
+    <string name="tip_jar_message">Orbot-u hazırlayan və saxlayan komandaya dəstək olmaq üçün ianə buraxın.</string>
+    <string name="tip_onion_ring">Onion Halqası Al</string>
+    <string name="tip_onion_soup">Onion Şorbası Al</string>
+    <string name="tip_onion_orchard">Onion Bağı Al</string>
+    <string name="tip_thank_you">Dəstəyiniz üçün təşəkkür edirik! 🧅</string>
+    <string name="tip_pending">İanəniz gözləmədədir. Təşəkkür edirik!</string>
+    <string name="tip_unavailable">İanə Qutusu hazırda əlçatmazdır. Zəhmət olmasa, daha sonra yenidən cəhd edin.</string>
+    <string name="tip_failed">İanəniz tamamlana bilmədi. Zəhmət olmasa, yenidən cəhd edin.</string>
+    <string name="tip_price_format">%1$s %2$s</string>
+    <string name="donate_disclaimer">Orbot-dan istifadə həmişə pulsuz olacaq. Bu tətbiqi istifadə etmək üçün heç bir ianə tələb olunmur.</string>
+    <string name="pref_category_connectivity">Bağlantı</string>
 </resources>
