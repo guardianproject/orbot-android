@@ -330,4 +330,20 @@
     <string name="stop_test">停止测试</string>
     <string name="approved">已批准</string>
     <string name="not_approved">未批准</string>
+    <string name="donate_button_label">🧅 捐赠 💸</string>
+    <string name="donate_title">Orbot 和 Tor：由您支持</string>
+    <string name="donate_message">与大型科技公司不同，Tor 不会通过出售您的数据来盈利。相反，每年都有捐赠者的支持让 Tor 保持强大。今天就捐赠，加入这一行动吧！</string>
+    <string name="donate_to_tor">向 Tor 捐赠 🧅</string>
+    <string name="tip_jar_title">Orbot 打赏罐 💸</string>
+    <string name="tip_jar_message">打赏一下，支持开发和维护 Orbot 的团队。</string>
+    <string name="tip_onion_ring">买个“洋葱圈”</string>
+    <string name="tip_onion_soup">买份“洋葱汤”</string>
+    <string name="tip_onion_orchard">买座“洋葱果园”</string>
+    <string name="tip_thank_you">感谢您的支持！🧅</string>
+    <string name="tip_pending">您的打赏正在处理中。谢谢！</string>
+    <string name="tip_unavailable">“打赏罐”目前不可用，请稍后重试。</string>
+    <string name="tip_failed">无法完成打赏，请重试。</string>
+    <string name="tip_price_format">%1$s %2$s</string>
+    <string name="donate_disclaimer">Orbot 将始终免费使用，捐赠完全自愿。</string>
+    <string name="pref_category_connectivity">连接</string>
 </resources>
