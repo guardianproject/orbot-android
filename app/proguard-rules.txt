@@ -1,7 +1,11 @@
--dontobfuscate
-# https://stackoverflow.com/questions/9651703/using-proguard-with-android-without-obfuscation
--optimizations !code/simplification/arithmetic,!field/*,!class/merging/*,!code/allocation/variable
+-keepattributes Signature,*Annotation*,InnerClasses,EnclosingMethod
+# readable line numbers in crash reports
+-keepattributes SourceFile,LineNumberTable
 
--keepattributes Signature
--keepattributes Annotation
+# libtor.so looks these fields up by name; the AAR ships no keep rules
+-keep class org.torproject.jni.TorService { long torConfiguration; int torControlFd; native <methods>; }
 
+# hev-jni.c RegisterNatives needs all four methods, even unused ones
+-keep class org.torproject.android.service.TProxyService { native <methods>; }
+
+-keep class com.scottyab.rootbeer.RootBeerNative { native <methods>; }
