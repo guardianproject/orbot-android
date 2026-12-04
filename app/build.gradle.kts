@@ -21,7 +21,8 @@ kotlin {
     }
 }
 
-val orbotBaseVersionCode = 1799300100
+//17.9.9-RC-2-tor-0.4.9.18.1
+val orbotBaseVersionCode = 1799300200
 
 fun getVersionName(): Provider<String> {
     // Gets the version name from the latest Git tag
@@ -84,7 +85,7 @@ configure<ApplicationExtension> {
 
     buildTypes {
         getByName("release") {
-            isShrinkResources = false
+            isShrinkResources = true
             isMinifyEnabled = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.txt"
