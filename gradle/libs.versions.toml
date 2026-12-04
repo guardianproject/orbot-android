@@ -1,4 +1,4 @@
-[vers-ons]
+[versions]
 agp = "9.5.3"
 androidx-appcompat = "1.8.0"
 androidx-biometric = "1.4.0"
