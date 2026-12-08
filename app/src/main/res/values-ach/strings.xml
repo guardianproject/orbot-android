@@ -10,4 +10,5 @@
     <!--Transparent Proxy screen-->
     <string name="app_name">Orbot</string>
     <string name="set_transport">Set Transport</string>
+    <string name="action_learn_more">Nong-ngec Mukene</string>
 </resources>
