@@ -330,4 +330,20 @@
     <string name="stop_test">Sınamayı durdur</string>
     <string name="approved">Kabul edildi</string>
     <string name="not_approved">Kabul edilmedi</string>
+    <string name="donate_button_label">🧅 Bağış yapın 💸</string>
+    <string name="donate_title">Orbot ve Tor: Gücünü sizden alır</string>
+    <string name="donate_message">Big Tech şirketlerinin aksine, Tor para kazanmak için verilerinizi satmaz. Bunun yerine her yıl gücünü bağışçılarından alır. Bugün bir bağış yapın!</string>
+    <string name="donate_to_tor">Tor için bağış yapın 🧅</string>
+    <string name="tip_jar_title">Orbot bağış kutusu 💸</string>
+    <string name="tip_jar_message">Orbot geliştirme ekibini desteklemek için bir bağış yapın.</string>
+    <string name="tip_onion_ring">Soğan halkaları satın alın</string>
+    <string name="tip_onion_soup">Soğan çorbası satın alın</string>
+    <string name="tip_onion_orchard">Soğan bahçesi satın alın</string>
+    <string name="tip_thank_you">Desteğiniz için teşekkürler! 🧅</string>
+    <string name="tip_pending">Bağışınız bekliyor. Teşekkürler!</string>
+    <string name="tip_unavailable">Bağış kutusu şu anda kullanılamıyor. Lütfen bir süre sonra yeniden deneyin.</string>
+    <string name="tip_failed">Bağışınız alınamadı. Lütfen yeniden deneyin.</string>
+    <string name="tip_price_format">%1$s %2$s</string>
+    <string name="donate_disclaimer">Orbot kullanmak her zaman ücretsiz olacaktır. Bu uygulamayı kullanmak için bağış yapmanız gerekmez.</string>
+    <string name="pref_category_connectivity">Bağlanabilirlik</string>
 </resources>
