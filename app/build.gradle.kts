@@ -169,7 +169,7 @@ androidComponents {
         variant.outputs.forEach { output ->
             if (output.versionCode.get() == orbotBaseVersionCode) {
                 val incrementMap =
-                    mapOf("armeabi-v7a" to 1, "arm64-v8a" to 2, "x86" to 4, "x86_64" to 5)
+                    mapOf("armeabi-v7a" to 1, "arm64-v8a" to 2, "x86_64" to 5)
                 val increment =
                     incrementMap[output.filters.find { it.filterType.name == "ABI" }?.identifier]
                         ?: 0
@@ -221,7 +221,6 @@ dependencies {
 
 
     // Tor
-    implementation(files("../libs/geoip.jar"))
     api(libs.tor.android)
     // uncomment to use a local build of tor-android:
     // api(files("../../tor-android/tor-android-binary/build/outputs/aar/tor-android-binary-debug.aar"))
