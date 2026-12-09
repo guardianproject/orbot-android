@@ -330,4 +330,20 @@
     <string name="stop_test">Ferma la prova</string>
     <string name="approved">Approvato</string>
     <string name="not_approved">Non approvato</string>
+    <string name="donate_button_label">🧅 Dona 💸</string>
+    <string name="donate_title">Orbot e Tor: alimentati da te stesso</string>
+    <string name="donate_message">A differenza delle grandi multinazionali, Tor non vende i tuoi dati per guadagnare. Invece, i donatori ogni anno mantengono Tor in salute. Unisciti al movimento con una donazione oggi!</string>
+    <string name="donate_to_tor">Dona a Tor 🧅</string>
+    <string name="tip_jar_title">Vaso delle mance di Orbot 💸</string>
+    <string name="tip_jar_message">Dai una mancia per sostenere la squadra che costruisce e mantiene Orbot.</string>
+    <string name="tip_onion_ring">Offri un anello di cipolla</string>
+    <string name="tip_onion_soup">Offri una zuppa di cipolle</string>
+    <string name="tip_onion_orchard">Offri una coltivazione di cipolle</string>
+    <string name="tip_thank_you">Grazie per il tuo sostegno! 🧅</string>
+    <string name="tip_pending">La tua mancia è in attesa. Grazie!</string>
+    <string name="tip_unavailable">Il vaso delle mance non è disponibile al momento. Riprova più tardi.</string>
+    <string name="tip_failed">La tua mancia non è stata completata. Riprova.</string>
+    <string name="tip_price_format">%2$s %1$s</string>
+    <string name="donate_disclaimer">Orbot sarà sempre libero da usare. Non è richiesta alcuna donazione per utilizzare questa app.</string>
+    <string name="pref_category_connectivity">Connettività</string>
 </resources>
