@@ -49,7 +49,7 @@
 
             <TextView
                 android:id="@+id/tvOrbotWillTest"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:paddingHorizontal="16dp"
                 android:text="@string/orbot_will_test_your_connection_to_determine_if_you_can_be_a_snowflake_proxy_for_others"
@@ -93,15 +93,14 @@
 
             <TextView
                 style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:paddingEnd="90dp"
                 android:text="@string/the_test_will_try_to_connect_directly_to_the_tor_network"
                 app:layout_constraintBottom_toBottomOf="@id/cvDirectConnect"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/cvDirectConnect"
-                app:layout_constraintTop_toTopOf="@id/cvDirectConnect"
-                tools:ignore="RtlSymmetry" />
+                app:layout_constraintTop_toTopOf="@id/cvDirectConnect" />
 
             <androidx.cardview.widget.CardView
                 android:id="@+id/cvTorDisconnect"
@@ -135,21 +134,21 @@
 
             <TextView
                 style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:paddingEnd="90dp"
                 android:text="@string/if_you_are_using_tor_bridges_they_will_temporarily_be_disconnected"
                 app:layout_constraintBottom_toBottomOf="@id/cvTorDisconnect"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/cvTorDisconnect"
-                app:layout_constraintTop_toTopOf="@id/cvTorDisconnect"
-                tools:ignore="RtlSymmetry" />
+                app:layout_constraintTop_toTopOf="@id/cvTorDisconnect" />
 
             <TextView
                 android:id="@+id/tvDisclaimer"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
+                android:layout_marginEnd="12dp"
                 android:text="@string/i_acknowledge_i_have_read_the_above"
                 app:layout_constraintEnd_toStartOf="@id/swAcknowledge"
                 app:layout_constraintStart_toStartOf="parent"
@@ -198,3 +197,4 @@
     </ScrollView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+                

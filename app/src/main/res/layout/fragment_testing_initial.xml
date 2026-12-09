@@ -71,15 +71,14 @@
             <TextView
                 android:id="@+id/tvWifiExplanation"
                 style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:paddingEnd="50dp"
                 android:text="@string/kindness_mode_runs_when_the_device_is_connected_to_wifi"
                 app:layout_constraintBottom_toBottomOf="@id/cvWifi"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/cvWifi"
-                app:layout_constraintTop_toTopOf="@id/cvWifi"
-                tools:ignore="RtlSymmetry" />
+                app:layout_constraintTop_toTopOf="@id/cvWifi" />
 
             <androidx.cardview.widget.CardView
                 android:id="@+id/cvSettings"
@@ -104,15 +103,14 @@
 
             <TextView
                 style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:paddingEnd="50dp"
                 android:text="@string/you_can_change_the_settings_anytime"
                 app:layout_constraintBottom_toBottomOf="@id/cvSettings"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/cvSettings"
-                app:layout_constraintTop_toTopOf="@id/cvSettings"
-                tools:ignore="RtlSymmetry" />
+                app:layout_constraintTop_toTopOf="@id/cvSettings" />
 
             <androidx.cardview.widget.CardView
                 android:id="@+id/cvCharging"
@@ -137,15 +135,14 @@
 
             <TextView
                 style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:paddingEnd="80dp"
                 android:text="@string/we_recommend_charging_the_device_when_running_kindness_mode"
                 app:layout_constraintBottom_toBottomOf="@id/cvCharging"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/cvCharging"
-                app:layout_constraintTop_toTopOf="@id/cvCharging"
-                tools:ignore="RtlSymmetry" />
+                app:layout_constraintTop_toTopOf="@id/cvCharging" />
 
             <androidx.cardview.widget.CardView
                 android:id="@+id/cvOtherVpn"
@@ -170,15 +167,14 @@
 
             <TextView
                 style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:paddingEnd="80dp"
                 android:text="@string/turn_off_kindness_mode_when_you_use_another_vpn_on_this_device"
                 app:layout_constraintBottom_toBottomOf="@id/cvOtherVpn"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/cvOtherVpn"
-                app:layout_constraintTop_toTopOf="@id/cvOtherVpn"
-                tools:ignore="RtlSymmetry" />
+                app:layout_constraintTop_toTopOf="@id/cvOtherVpn" />
 
             <Button
                 android:id="@+id/btnCancel"
@@ -214,3 +210,4 @@
     </ScrollView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+                    
