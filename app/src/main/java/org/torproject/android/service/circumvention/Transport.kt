@@ -182,8 +182,7 @@ enum class Transport(val id: String) {
                         ShadowSocks.SCHEME -> {
                             // Start built-in ShadowSocks client, if supported.
                             val address = ShadowSocks.start(context, proxy.toString())
-
-                            if (!address.isNullOrEmpty()) {
+                            if (address.isNotEmpty()) {
                                 // Set local address of ShadowSocks client as proxy.
                                 result.add("Socks5Proxy $address")
                             }
@@ -324,8 +323,7 @@ enum class Transport(val id: String) {
                     // Still need to start ShadowSocks and get the right proxy config.
                     if (proxy?.scheme == ShadowSocks.SCHEME) {
                         val address = ShadowSocks.start(context, proxy.toString())
-
-                        if (!address.isNullOrEmpty()) {
+                        if (address.isNotEmpty()) {
                             // Since we rewrite `proxy` from `ss://` to `socks5://`, this won't be called again.
                             proxy = URI("socks5://$address")
                         }
