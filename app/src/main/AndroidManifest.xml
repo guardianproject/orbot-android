@@ -53,6 +53,10 @@
     HTTP-style protocol) and for UPnP IGD requests to map ports for Snowflake Proxy, (which are also
     unencrypted HTTP-style requests).
      -->
+    <!-- ADD android:memtagMode="sync"
+            to crash on UAF on arm64 devices with MTE enabled
+            https://gitlab.torproject.org/tpo/mobile/tor-android/-/work_items/6
+    -->
     <application
         android:name=".OrbotApp"
         android:allowBackup="false"
