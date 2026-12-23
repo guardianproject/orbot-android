@@ -26,7 +26,7 @@ screengrab = "2.1.1"
 serialization = "1.13.0"
 tor-android = "0.4.9.18.1"
 upnp = "1.1.0"
-version-catalog-update = "1.1.2"
+version-catalog-update = "1.1.3"
 
 [libraries]
 androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidx-appcompat" }
