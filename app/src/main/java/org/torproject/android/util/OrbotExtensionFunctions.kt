@@ -17,7 +17,6 @@ import androidx.core.net.toUri
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentManager
-import androidx.preference.ListPreference
 import org.torproject.android.service.OrbotConstants
 import org.torproject.android.service.OrbotService
 import java.text.Normalizer
@@ -146,20 +145,6 @@ fun Fragment.openSystemSettings() {
             Uri.fromParts("package", activity?.packageName, null)
         ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     )
-}
-
-fun ListPreference.removeEntry(label: String) {
-    val entries = entries?.toMutableList() ?: return
-    val entryValues = entryValues?.toMutableList() ?: return
-
-    val index = entryValues.indexOf(label)
-    if (index == -1) return
-
-    entries.removeAt(index)
-    entryValues.removeAt(index)
-
-    this.entries = entries.toTypedArray()
-    this.entryValues = entryValues.toTypedArray()
 }
 
 fun FragmentManager.dismissAllDialogFragments() {

@@ -1,0 +1,6 @@
+- update to tor 0.4.9.18
+- update to lyrebird (obfs4) 0.10.1 and Snowflake 2.15.4
+- Wi-Fi no longer required, so Orbot can install on more devices
+- fixes for untranslated text and spacing in the Choose Apps screen
+- app build optimizations
+- updated built-in bridges and many translations

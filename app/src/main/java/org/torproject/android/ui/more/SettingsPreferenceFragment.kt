@@ -27,7 +27,6 @@ import org.torproject.android.service.tor.ShadowSocks
 import org.torproject.android.util.NetworkUtils
 import org.torproject.android.util.Prefs
 import org.torproject.android.util.openSystemSettings
-import org.torproject.android.util.removeEntry
 import org.torproject.android.util.sendIntentToService
 
 class SettingsPreferenceFragment : AbstractPreferenceFragment(), OnPreferenceChangeListener {
@@ -149,16 +148,7 @@ class SettingsPreferenceFragment : AbstractPreferenceFragment(), OnPreferenceCha
                 true
             }
 
-
         val proxyType = findPreference<ListPreference>(Prefs.PREF_PROXY_TYPE)
-        if (!ShadowSocks.isShadowSocksSupported()) {
-            proxyType?.removeEntry(ShadowSocks.SCHEME)
-
-            if (proxyType?.value == ShadowSocks.SCHEME) {
-                proxyType.value = ""
-            }
-        }
-
         if (proxyType != null) {
             proxyType.onPreferenceChangeListener = this
 

@@ -45,10 +45,7 @@ object ShadowSocks {
      * Starts the packaged Rust ShadowSocks client as a subprocess from a file masquerading
      * as a library.
      */
-    @JvmStatic
-    fun start(context: Context, serverUrl: String): String? {
-        if (!isShadowSocksSupported()) return null
-
+    fun start(context: Context, serverUrl: String): String {
         stop()
 
         val file = File(context.applicationInfo.nativeLibraryDir, "libsslocal.so")
@@ -93,8 +90,4 @@ object ShadowSocks {
         }
     }
 
-    @JvmStatic
-    fun isShadowSocksSupported(): Boolean {
-        return Build.SUPPORTED_ABIS.firstOrNull()?.equals("x86") != true
-    }
 }
