@@ -170,9 +170,9 @@ object AutoConf {
         var transport: Transport? = null
         val customBridges = mutableListOf<String>()
 
-        for (setting in settings ?: emptyList()) {
-            if (setting.bridge.type == IPtProxy.Snowflake) {
-                val bridges = setting.bridge.bridges
+        for ((bridge) in settings ?: emptyList()) {
+            if (bridge.type == IPtProxy.Snowflake) {
+                val bridges = bridge.bridges
 
                 // If there are Snowflake bridge line updates, update our built-in ones!
                 // Note: We ignore the source ("bridgedb" or "builtin") here on purpose.
@@ -181,9 +181,9 @@ object AutoConf {
                 }
 
                 if (transport == null) transport = Transport.SNOWFLAKE
-            } else if (setting.bridge.type == IPtProxy.Obfs4) {
-                if (setting.bridge.source == MoatApi.Bridge.SOURCE_BUILTIN) {
-                    val bridges = setting.bridge.bridges
+            } else if (bridge.type == IPtProxy.Obfs4) {
+                if (bridge.source == MoatApi.Bridge.SOURCE_BUILTIN) {
+                    val bridges = bridge.bridges
 
                     // If there are Obfs4 bridge line updates, update our built-in ones!
                     if (!bridges.isNullOrEmpty()) {
@@ -191,14 +191,14 @@ object AutoConf {
                     }
 
                     if (transport == null) transport = Transport.OBFS4
-                } else if (!setting.bridge.bridges.isNullOrEmpty()) {
-                    customBridges.addAll(setting.bridge.bridges)
+                } else if (!bridge.bridges.isNullOrEmpty()) {
+                    customBridges.addAll(bridge.bridges)
 
                     if (transport == null) transport = Transport.CUSTOM
                 }
-            } else if (setting.bridge.type == IPtProxy.Webtunnel) {
-                if (setting.bridge.source == MoatApi.Bridge.SOURCE_BUILTIN) {
-                    val bridges = setting.bridge.bridges
+            } else if (bridge.type == IPtProxy.Webtunnel) {
+                if (bridge.source == MoatApi.Bridge.SOURCE_BUILTIN) {
+                    val bridges = bridge.bridges
 
                     // If there are Webtunnel bridge line updates, update our built-in ones!
                     if (!bridges.isNullOrEmpty()) {
@@ -206,14 +206,14 @@ object AutoConf {
                     }
 
                     if (transport == null) transport = Transport.WEBTUNNEL
-                } else if (!setting.bridge.bridges.isNullOrEmpty()) {
-                    customBridges.addAll(setting.bridge.bridges)
+                } else if (!bridge.bridges.isNullOrEmpty()) {
+                    customBridges.addAll(bridge.bridges)
 
                     if (transport == null) transport = Transport.CUSTOM
                 }
-            } else if (setting.bridge.type == IPtProxy.Dnstt) {
-                if (setting.bridge.source == MoatApi.Bridge.SOURCE_BUILTIN) {
-                    val bridges = setting.bridge.bridges
+            } else if (bridge.type == IPtProxy.Dnstt) {
+                if (bridge.source == MoatApi.Bridge.SOURCE_BUILTIN) {
+                    val bridges = bridge.bridges
 
                     // If there are DNSTT bridge line updates, update our built-in ones!
                     if (!bridges.isNullOrEmpty()) {
@@ -222,8 +222,8 @@ object AutoConf {
                     }
 
                     if (transport == null) transport = Transport.CUSTOM
-                } else if (!setting.bridge.bridges.isNullOrEmpty()) {
-                    customBridges.addAll(setting.bridge.bridges)
+                } else if (!bridge.bridges.isNullOrEmpty()) {
+                    customBridges.addAll(bridge.bridges)
 
                     if (transport == null) transport = Transport.CUSTOM
                 }

@@ -56,7 +56,7 @@ class ExitNodeBottomSheet : OrbotBottomSheetDialogFragment() {
             sortedCountries[locale.displayCountry] = locale
         }
 
-        sortedCountries.forEach { (name, locale) ->
+        sortedCountries.forEach { [name, locale] ->
             val display = Regionalization.getFlagEmojiForCountryCode(locale.country) + " " + name
             items.add(locale.country to display)
         }
@@ -82,7 +82,7 @@ class ExitNodeBottomSheet : OrbotBottomSheetDialogFragment() {
         }
 
         override fun onBindViewHolder(holder: ViewHolder, position: Int) {
-            val (code, displayName) = list[position]
+            val [code, displayName] = list[position]
 
             holder.text.text = displayName
             holder.check.visibility = if (code == selectedCode) View.VISIBLE else View.GONE

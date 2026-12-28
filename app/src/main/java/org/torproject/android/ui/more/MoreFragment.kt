@@ -50,7 +50,7 @@ class MoreFragment : Fragment() {
 
         val rows = mutableListOf<String>()
 
-        val (httpValue, socksValue) = proxyPortDisplayValues(
+        val [httpValue, socksValue] = proxyPortDisplayValues(
             httpPort,
             socksPort
         )
